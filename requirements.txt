@@ -1,0 +1,7 @@
+# --- Core game (required to play) ---
+pygame==2.6.1
+
+# --- AI extras (only needed for the "WATCH AI LEARN" mode) ---
+# The normal game runs without these; install them to watch the AI train.
+numpy
+torch
